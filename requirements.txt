@@ -1,0 +1,5 @@
+python-telegram-bot
+google-genai
+pydantic
+python-dotenv
+pocketflow

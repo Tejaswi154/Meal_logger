@@ -1,0 +1,4 @@
+.env
+macros.db
+venv/
+__pycache__/
